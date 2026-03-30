@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "*.embeddedhtml": "html",
+        "unistd.h": "c",
+        "stdlib.h": "c",
+        "string.h": "c",
+        "configchat.h": "c",
+        "stddef.h": "c",
+        "network.h": "c"
+    }
+}
